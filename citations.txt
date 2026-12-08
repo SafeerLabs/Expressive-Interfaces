@@ -1,0 +1,83 @@
+Beeld en Geluid. (2013a). Algemene sfeer van een bedrijfskantine [General
+    atmosphere of a company canteen] [Sound recording]. Wikimedia Commons.
+    https://commons.wikimedia.org/wiki/File:Algemene_sfeer_van_een_bedrijfskantine_-_SoundCloud_-_Beeld_en_Geluid.ogg
+
+Beeld en Geluid. (2013b). Radiostilte op een scheepsradio [Radio silence on
+    a ship's radio] [Sound recording]. Wikimedia Commons.
+    https://commons.wikimedia.org/wiki/File:Radiostilte_op_een_scheepsradio_-_SoundCloud_-_Beeld_en_Geluid.ogg
+
+cori. (2008). Rain against the window [Sound recording]. Wikimedia Commons.
+    https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg
+
+DrTrumpet. (2020). Audio Hörbild Grillenzirpen - nachts um 3 im Föhrenwald
+    Mödling [Crickets chirping at 3 a.m. in the pine forest in Mödling]
+    [Sound recording]. Wikimedia Commons.
+    https://commons.wikimedia.org/wiki/File:Audio_H%C3%B6rbild_Grillenzirpen_-_nachts_um_3_im_F%C3%B6hrenwald_M%C3%B6dling.ogg
+
+Joplin, S. (1916). Maple leaf rag [Piano roll recording; MIDI conversion by
+    PlayerRoll]. Wikimedia Commons.
+    https://commons.wikimedia.org/wiki/File:Maple_leaf_rag_-_played_by_Scott_Joplin_1916_V2.ogg
+    (Original work published 1899)
+
+MDN contributors. (n.d.-a). Autoplay guide for media and Web Audio APIs.
+    MDN Web Docs. Retrieved December 6, 2026, from
+    https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay
+
+MDN contributors. (n.d.-b). cursor. MDN Web Docs. Retrieved December 6,
+    2026, from
+    https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/cursor
+
+MDN contributors. (n.d.-c). Element: keydown event. MDN Web Docs. Retrieved
+    December 6, 2026, from
+    https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event
+
+MDN contributors. (n.d.-d). Element: mousedown event. MDN Web Docs.
+    Retrieved December 6, 2026, from
+    https://developer.mozilla.org/en-US/docs/Web/API/Element/mousedown_event
+
+MDN contributors. (n.d.-e). Element: wheel event. MDN Web Docs. Retrieved
+    December 6, 2026, from
+    https://developer.mozilla.org/en-US/docs/Web/API/Element/wheel_event
+
+MDN contributors. (n.d.-f). KeyboardEvent: key property. MDN Web Docs.
+    Retrieved December 6, 2026, from
+    https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key
+
+MDN contributors. (n.d.-g). Location: reload() method. MDN Web Docs.
+    Retrieved December 6, 2026, from
+    https://developer.mozilla.org/en-US/docs/Web/API/Location/reload
+
+MDN contributors. (n.d.-h). max-width. MDN Web Docs. Retrieved December 6,
+    2026, from
+    https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/max-width
+
+MDN contributors. (n.d.-i). <meta name="viewport">. MDN Web Docs. Retrieved
+    December 6, 2026, from
+    https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport
+
+MDN contributors. (n.d.-j). <named-color>. MDN Web Docs. Retrieved
+    December 6, 2026, from
+    https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/named-color
+
+MDN contributors. (n.d.-k). transition. MDN Web Docs. Retrieved December 6,
+    2026, from
+    https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition
+
+MDN contributors. (n.d.-l). WheelEvent: deltaY property. MDN Web Docs.
+    Retrieved December 6, 2026, from
+    https://developer.mozilla.org/en-US/docs/Web/API/WheelEvent/deltaY
+
+Open-Meteo. (n.d.). Weather forecast API [API documentation]. Retrieved
+    December 6, 2026, from https://open-meteo.com/en/docs
+
+Rodríguez, W. (2023). Sound inside Tocumen airport in Panama [Sound
+    recording]. Wikimedia Commons.
+    https://commons.wikimedia.org/wiki/File:Sound_inside_Tocumen_airport_in_Panama.flac
+
+Satie, E. (2011). Gymnopédie no. 1 [Song recorded by K. MacLeod].
+    Wikimedia Commons.
+    https://commons.wikimedia.org/wiki/File:Gymnopedie_No._1_(ISRC_USUAN1100787).mp3
+    (Original work published 1888)
+
+Slidesgo. (n.d.). World Radio Day [Presentation template]. Retrieved
+    December 6, 2026, from https://slidesgo.com

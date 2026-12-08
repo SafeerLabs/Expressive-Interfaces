@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Between Stations</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="page">
+      <div id="intro">
+        <h1>Between Stations</h1>
+        <p id="instructions">Turn on the radio to start.</p>
+      </div>
+
+      <!-- radio -->
+      <div id="radio">
+        <!-- dial with the numbers -->
+        <div id="dial">
+          <span class="number" style="left: 2.4%">88</span>
+          <span class="number" style="left: 12.2%">90</span>
+          <span class="number" style="left: 22%">92</span>
+          <span class="number" style="left: 31.7%">94</span>
+          <span class="number" style="left: 41.5%">96</span>
+          <span class="number" style="left: 51.2%">98</span>
+          <span class="number" style="left: 61%">100</span>
+          <span class="number" style="left: 70.7%">102</span>
+          <span class="number" style="left: 80.5%">104</span>
+          <span class="number" style="left: 90.2%">106</span>
+
+          <!-- dots where the stations are -->
+          <div class="marker" id="marker0" style="left: 3.9%"></div>
+          <div class="marker" id="marker1" style="left: 20.5%"></div>
+          <div class="marker" id="marker2" style="left: 42%"></div>
+          <div class="marker" id="marker3" style="left: 68.3%"></div>
+          <div class="marker" id="marker4" style="left: 94.6%"></div>
+          <!-- secret station, hidden at the start -->
+          <div class="marker" id="marker5" style="left: 60.5%; display: none"></div>
+
+          <div id="needle"></div>
+        </div>
+
+        <div id="front">
+          <canvas id="speaker" width="360" height="200"></canvas>
+
+          <div id="controls">
+            <div id="frequency">--.- FM</div>
+            <div id="knob">
+              <div id="knob-line"></div>
+            </div>
+            <button id="down-btn">-</button>
+            <button id="power-btn">ON</button>
+            <button id="up-btn">+</button>
+            <div id="power-light"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- station text -->
+      <div id="broadcast">
+        <h3 id="station-name"></h3>
+        <p id="message"></p>
+        <p id="counter">stations found: 0 / 5</p>
+      </div>
+
+      <!-- ending (hdden) -->
+      <div id="ending">
+        <h1>Thanks for listening!</h1>
+        <p>
+          I used to feel like I had to pick one place. Now I think it's okay
+          to be somewhere in between.
+        </p>
+        <p id="ending-time"></p>
+        <button id="again-btn">Listen again</button>
+      </div>
+    </div>
+
+    <!-- sounds -->
+    <audio id="static-sound" loop>
+      <source src="audio/static.mp3" type="audio/mpeg" />
+    </audio>
+    <audio id="sound0" loop>
+      <source src="audio/kitchen.mp3" type="audio/mpeg" />
+    </audio>
+    <audio id="sound1" loop>
+      <source src="audio/departures.mp3" type="audio/mpeg" />
+    </audio>
+    <audio id="sound2" loop>
+      <source src="audio/weather.mp3" type="audio/mpeg" />
+    </audio>
+    <audio id="sound3" loop>
+      <source src="audio/languages.mp3" type="audio/mpeg" />
+    </audio>
+    <audio id="sound4" loop>
+      <source src="audio/latenight.mp3" type="audio/mpeg" />
+    </audio>
+    <audio id="sound5" loop>
+      <source src="audio/between.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

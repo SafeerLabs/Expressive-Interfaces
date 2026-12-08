@@ -1,0 +1,187 @@
+body {
+  background-color: #333333;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  transition: background-color 2s;
+}
+
+#page {
+  padding: 10px;
+}
+
+h1 {
+  margin-top: 30px;
+}
+
+/* radio */
+
+#radio {
+  width: 90%;
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+  background-color: silver;
+  border: 3px solid black;
+  border-radius: 20px;
+  transition: opacity 2s;
+}
+
+#dial {
+  position: relative;
+  height: 60px;
+  background-color: white;
+  border: 2px solid black;
+  color: black;
+  cursor: pointer;
+}
+
+
+.number {
+  position: absolute;
+  top: 5px;
+  margin-left: -8px;
+  font-size: 12px;
+}
+
+.marker {
+  position: absolute;
+  bottom: 8px;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  border-radius: 50%;
+  background-color: gray;
+}
+
+.found {
+  background-color: red;
+}
+
+#needle {
+  position: absolute;
+  top: 0;
+  left: 2%;
+  width: 2px;
+  height: 100%;
+  background-color: red;
+}
+
+#front {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 20px;
+}
+
+#speaker {
+  width: 55%;
+  background-color: black;
+  border: 2px solid black;
+}
+
+#controls {
+  width: 35%;
+}
+
+#frequency {
+  padding: 5px;
+  background-color: black;
+  color: lime;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 24px;
+}
+
+#knob {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  margin: 15px auto;
+  background-color: #555555;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+#knob-line {
+  position: absolute;
+  top: 5px;
+  left: 47px;
+  width: 6px;
+  height: 30px;
+  background-color: white;
+}
+
+button {
+  font-size: 16px;
+  padding: 5px 10px;
+}
+
+#power-light {
+  width: 12px;
+  height: 12px;
+  margin: 10px auto;
+  background-color: #550000;
+  border-radius: 50%;
+}
+
+/* text under the radio */
+
+#broadcast {
+  width: 90%;
+  max-width: 700px;
+  margin: 20px auto;
+  transition: opacity 2s;
+}
+
+#station-name {
+  color: yellow;
+}
+
+#message {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 18px;
+}
+
+#counter {
+  font-size: 14px;
+}
+
+/* ending */
+
+#ending {
+  display: none;
+  opacity: 0;
+  margin-top: 100px;
+  font-size: 20px;
+  transition: opacity 3s;
+}
+
+/* phones */
+
+.small h1 {
+  font-size: 26px;
+}
+
+.small #radio {
+  width: auto;
+  padding: 10px;
+}
+
+.small #speaker {
+  width: 100%;
+}
+
+.small #controls {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.small #message {
+  font-size: 16px;
+}
+
+.small .number {
+  font-size: 9px;
+}
